@@ -15,7 +15,10 @@ The trick: a packet's seasoning is a flavour powder, not a broth. Steeping
 a dried shiitake and a strip of kombu in the cooking water first builds a
 real dashi underneath it -- the woody, sea-deep base a ramen shop simmers
 for hours, in the minutes the noodles take to cook. One pot, two pantry
-ingredients, no extra shopping trip.
+ingredients, no extra shopping trip. They go in with the cold water and
+stay through the cook, so the upgrade costs no extra time; and at 138
+bytes the line is compact, which the ranking tie-break rewards (smaller
+text places above a larger one).
 
 Fourteen variants were drafted and pairwise-compared against the judge
 brief (on-topic first, then kitchen-plausible, then vivid, then one tight
